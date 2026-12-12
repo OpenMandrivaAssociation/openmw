@@ -16,9 +16,10 @@ BuildRequires:	cmake
 BuildRequires:	ninja
 BuildRequires:	ogre
 BuildRequires:	boost-devel
-# Boost.Iostreams 1.93's CMake config requires BZip2 and links -llzma.
+# Boost.Iostreams 1.93's CMake config requires BZip2 and links -llzma and -lzstd.
 BuildRequires:	pkgconfig(bzip2)
 BuildRequires:	pkgconfig(liblzma)
+BuildRequires:	pkgconfig(libzstd)
 BuildRequires:	ffmpeg-devel
 BuildRequires:	qmake-qt6
 BuildRequires:  cmake(Qt6)
