@@ -3,12 +3,13 @@
 
 Summary:	A reimplementation of The Elder Scrolls III: Morrowind
 Name:		openmw
-Version:	0.51.0
-Release:	9
+Version:	0.52.0
+Release:	1
 Group:		Games/Adventure
 License:	GPLv3+
 Url:		https://openmw.org
-Source0:	https://github.com/OpenMW/openmw/archive/refs/tags/openmw-%{version}/%{name}-%{name}-%{version}.tar.gz
+# Mirror:	https://github.com/OpenMW/openmw/archive/refs/tags/openmw-%{version}/%{name}-%{name}-%{version}.tar.gz
+Source0:	https://gitlab.com/OpenMW/openmw/-/archive/openmw-%{version}/openmw-openmw-%{version}.tar.bz2
 Source1:	%{name}.rpmlintrc
 Source2:	https://github.com/bulletphysics/bullet3/archive/refs/tags/3.17.tar.gz
 
